@@ -19,7 +19,7 @@ clientinfo.xml ([Packet versions](#packet-versions)).
 <img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-3a3a3a?style=flat-square">
 <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-d69e2e?style=flat-square">
 
-[Install](#-install-a-release) · [Quick start](#-quick-start) · [What works](#-what-works) · [An AI plays it](#-an-ai-plays-it) · [Server](#-server) · [Development](#-development) · [Not done yet](#-not-done-yet)
+[Install](#-install-a-release) · [Quick start](#-quick-start) · [What works](#-what-works) · [An AI plays it](#-an-ai-plays-it) · [Working with an AI agent](#-working-on-it-with-an-ai-agent) · [Server](#-server) · [Development](#-development) · [Not done yet](#-not-done-yet)
 
 </div>
 
@@ -97,6 +97,28 @@ against `main`.
 </td>
 </tr>
 </table>
+
+## 🤖 Working on it with an AI agent
+
+Anyone with an AI coding agent (Claude Code, Codex, OpenCode, Cursor, Gemini CLI, Copilot, …) can work on this
+repository: the rules, the map of the code and the finish line are in [AGENTS.md](AGENTS.md), and `CLAUDE.md` points
+there. **Point the agent at `AGENTS.md` first and let it read before it edits.**
+
+- **It is open source, under MIT OR Apache-2.0.** You may fork, modify, package and publish your own build, commercial
+  use included, as long as you keep the copyright and license notice ([Licenses](#-licenses)). No game data is
+  licensed here; each player brings their own.
+- **Give it the means to check its work**: Rust and a server or a `data.grf` (a client can then run), and the network
+  access to read rathena's source. An agent that can build, run the tests and play the client ships usable changes; one
+  that can only write text needs its work checked by hand.
+- **A prompt that works**: say what you want, where, and how you will judge it. *"Add the X window from `ui/memorial.rs`
+  as a model; it must open on the packet and pass `verify.sh`"* beats *"make X"*.
+- **Rules that bite**: no game data or screenshots in commits, `clippy -D warnings` clean, protocol facts from
+  rathena's source only, `ponytail:` on shortcuts. `CONTRIBUTING.md` has the rest.
+- **It may ask you** for the path to your game data, which server to use, or before pushing, opening a PR or deleting
+  something. Answer once, with the detail, and let it continue.
+- **Check before you trust**: run `cargo fmt --check`, `cargo clippy --release --all-targets -- -D warnings` and
+  `cargo test --release` yourself, and look at the diff. An agent that says "done" without the commands' output is not
+  done.
 
 ## ✨ What works
 
@@ -231,18 +253,22 @@ A bug report helps most with your OS, the release you downloaded, and that `cras
 
 ### 🤖 With an AI agent
 
-Paste this into Claude Code, Codex or any coding agent:
+Paste this into Claude Code, Codex or any coding agent (the prompt below stands on its own; for working on the code
+after that, see [Working on it with an AI agent](#-working-on-it-with-an-ai-agent)):
 
 ```text
 Set up https://github.com/kindraywind/rustnarok-client for me and get it running.
 
-1. Clone it and install what its README's Quick start lists for my OS (rustup picks up the pinned nightly).
-2. Ask me where my official kRO data.grf is (and any translation pack or BGM folder). Never download game data.
-   Link them into the repository folder, or set RUSTNAROK_CLIENT_GRF.
+1. Clone it, read its AGENTS.md first, and install what its README's Quick start lists for my OS (rustup picks up the
+   pinned nightly). Never download game data.
+2. Ask me, in one message, where my official kRO data.grf is (and any translation pack or BGM folder). Link them into
+   the repository folder, or set RUSTNAROK_CLIENT_GRF.
 3. Ask me which server to join. If I have none, set up a local rathena from
    https://github.com/kindraywind/rathena (branch rustnarok, follow its RUSTNAROK.md) and make me an account.
-4. Run `cargo run --release` and check it reaches the login window.
+4. Build with `cargo build --release`, run it, and check it reaches the login window. If it fails, fix it or tell me
+   what is missing; don't report it as done.
 5. Then build rustnarok-client-mcp and add it as an MCP server (README: "Driving the client"), so you can play it with me.
+6. Finish with a short report: what you ran, what passed, what is still missing on my machine.
 ```
 
 ### ✋ By hand
@@ -458,6 +484,10 @@ PNG), `lua_dump`, `messages`, `job_name`, `act_sounds`, `str_dump`, `map_info`, 
 - `cargo fmt` (`rustfmt.toml`, 160 columns) and `cargo clippy` stay clean.
 - The crate and binary are `rustnarok-client` (the library `rustnarok_client`); dev switches start with
   `RUSTNAROK_CLIENT_`.
+- **For an agent**: `cargo fmt --check`, `cargo clippy --release --all-targets -- -D warnings` and the tests your
+  change touches pass before you report; a visible change also gets a scenario and `visual.py check`. Say which
+  commands ran and which you could not, and where. Protocol facts only from rathena's source; an unverified one is
+  `ponytail:`. Don't commit game data, screenshots or secrets. Report in the language of the request.
 
 ## 🚧 Not done yet
 
@@ -486,7 +516,16 @@ owner the work is worth continuing.
 ## 📜 Licenses
 
 Open source under either of [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option. Contributions are
-taken under the same terms.
+taken under the same terms. In short:
+
+- **You may** use, copy, modify, merge, publish, distribute, sublicense and sell this code, privately or commercially,
+  and fork it into your own client.
+- **You must** keep the copyright and permission notice with copies or substantial portions of the code (the MIT
+  license's one condition; Apache-2.0 asks for the same and adds a short NOTICE). [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+  names the code that comes from elsewhere; keep its notices too.
+- **You don't have to** publish your changes, but a pull request is welcome if you do.
+- **The licenses cover this code only**: not the game's data, art, sounds or names, which stay Gravity's (see the
+  paragraphs below), and not the two fan-made/AI-assisted badges in `assets/`.
 
 <img src="assets/ai-assisted.png" width="110" align="right" alt="AI-Assisted">
 <img src="assets/ro-fan-made.png" width="120" align="right" alt="RO Fan Made">

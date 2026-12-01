@@ -8,6 +8,21 @@ description: Development loop for rustnarok-client shared by everyone working on
 Personal or machine-specific notes (your server's ports, data paths, task lists) go in a skill of your own under
 `.claude/skills/local-<you>/`, which git ignores. Keep this one true for every machine.
 
+## How to run a task here
+
+The rulebook for an agent is the repository's [AGENTS.md](../../../AGENTS.md): work the whole ticket, read before you
+edit, verify before you call it done, ask once in one message when only the user can answer, and never invent a
+protocol fact. This skill is the how; AGENTS.md is the what and the bar.
+
+- **Pick a lane for real work**: `lane.sh new` (below) so your build, clients and scenarios don't fight another
+  session's. Trivial doc-only edits can go on a plain branch.
+- **Order of work**: reproduce, check the facts, plan, test first, code, `verify.sh` to `VERIFY: PASS`, then the
+  feature's `visual.py check`. Don't stop for approval between those steps; the merge bar and the PR are the report.
+- **Say what you ran.** Every "done" carries the commands and their result. A check you skipped says so and why.
+- **Stop and ask the user** only for: their server or game data paths, an account to use, a push to a remote they
+  didn't name, merging a PR they didn't ask you to merge, or deleting something you didn't create.
+- **Commit messages** are plain and short like the history; one change per commit, `Closes #<n>` in the PR body.
+
 ## The repo's rules
 
 - **Clean room**: protocol facts from rathena's source (`src/map/clif.cpp`, `packets.hpp`, `clif_packetdb.hpp` on

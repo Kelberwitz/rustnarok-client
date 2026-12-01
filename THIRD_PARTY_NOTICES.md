@@ -3,6 +3,9 @@
 rustnarok-client's own code is written for this project. One file carries code from elsewhere, under these licenses, and two images are
 Gravity's artwork.
 
+If you redistribute a copy or a modified build, keep this file and the notices below with it: the MIT license under
+which the code in `src/grf/mixcrypt.rs` is taken asks for it.
+
 ## src/grf/mixcrypt.rs — GRF "mixcrypt" decryption
 
 Adapted from Korangar (https://github.com/vE5li/korangar), under the MIT License:
