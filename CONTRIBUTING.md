@@ -1,7 +1,7 @@
 # Contributing
 
-This is a beta, and issues and pull requests are welcome. Contributions are taken under the project's own terms, MIT
-OR Apache-2.0; you keep the copyright of what you write.
+This is a beta, and issues and pull requests are welcome. Contributions are taken under the project's own terms, the
+[MIT license](LICENSE); you keep the copyright of what you write.
 
 ## Working with an AI agent
 

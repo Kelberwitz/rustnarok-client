@@ -51,7 +51,7 @@ jobs:
             exit 0
           fi
           mkdir "$dir"
-          cp LICENSE-MIT LICENSE-APACHE README.md THIRD_PARTY_NOTICES.md "$dir"
+          cp LICENSE README.md "$dir"
           if [ "$RUNNER_OS" = Windows ]; then
             cp target/release/rustnarok-client.exe "$dir"
             7z a "$dir.zip" "$dir"

@@ -1,0 +1,18 @@
+rustnarok-client license
+
+Copyright (c) 2026 The rustnarok-client contributors
+
+Everyone is granted, free of charge, the right to use, copy, change, publish, distribute, sublicense and sell this
+project's code, private or commercial, and to publish it under another name. The only condition is that the copyright
+line and this file travel with copies or substantial parts of the code.
+
+You do not have to publish your changes, and the code comes with no warranty of any kind, express or implied: if it
+breaks something, that is on whoever uses it.
+
+What this license does not cover:
+
+- Ragnarok Online, its name, art, sounds, music, data and everything else in the game, which belong to Gravity Co.,
+  Ltd. and its licensors. No game data is included here; each player brings their own.
+- The "RO Fan Made" and "AI-Assisted" badges in assets/, which are Gravity's artwork.
+- Ragnarok Online is a trademark of Gravity Co., Ltd. This client is unofficial, and not affiliated with, endorsed by or
+  sponsored by Gravity. Diablo is a trademark of Blizzard Entertainment, named only to describe a mod experiment's look.

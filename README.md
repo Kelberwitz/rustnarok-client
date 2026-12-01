@@ -16,7 +16,7 @@ clientinfo.xml ([Packet versions](#packet-versions)).
 
 <img alt="100% Rust" src="https://img.shields.io/badge/100%25-Rust-b7410e?style=flat-square&logo=rust">
 <img alt="Windows · macOS · Linux" src="https://img.shields.io/badge/Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-native-2f7bf5?style=flat-square">
-<img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-3a3a3a?style=flat-square">
+<img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-3a3a3a?style=flat-square">
 <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-d69e2e?style=flat-square">
 
 [Install](#-install-a-release) · [Quick start](#-quick-start) · [What works](#-what-works) · [An AI plays it](#-an-ai-plays-it) · [Working with an AI agent](#-working-on-it-with-an-ai-agent) · [Server](#-server) · [Development](#-development) · [Not done yet](#-not-done-yet)
@@ -103,9 +103,9 @@ This repository is built for an AI coding agent to work in (Claude Code, Codex, 
 …): the rules, the map of the code and the finish line are in [AGENTS.md](AGENTS.md), and `CLAUDE.md` points there.
 **Point the agent at `AGENTS.md` first and let it read before it edits.**
 
-- **It is open source, under MIT OR Apache-2.0.** The code may be modified, packaged and published under your own name,
-  commercial use included; the licenses' only condition is keeping the copyright notice ([Licenses](#-licenses)). No
-  game data is licensed here; each player brings their own.
+- **It is open source, under the MIT license.** The code may be modified, packaged and published under your own name,
+  commercial use included; the only condition is keeping the copyright line ([Licenses](#-licenses)). No game data is
+  licensed here; each player brings their own.
 - **Give it the means to check its work**: Rust and a server or a `data.grf` (a client can then run), and the network
   access to read rathena's source. An agent that can build, run the tests and play the client ships usable changes; one
   that can only write text needs its work checked by hand.
@@ -505,19 +505,19 @@ conversation, not at the start of work, and nothing if it hasn't helped.
 
 ## 📜 Licenses
 
-Open source under either of [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option. In short: use, modify,
-publish, sell or rebrand this code freely, private or commercial; the one condition is that the copyright and
-permission notice travel with copies or substantial parts of it. You don't have to publish your changes. The licenses
-cover this code only: not the game's data, art, sounds or names, which stay Gravity's (see below), and not the two
-fan-made/AI-assisted badges in `assets/` ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
+Open source under the [MIT license](LICENSE). In short: use, modify, publish, sell or rebrand this code freely, private
+or commercial; the one condition is that the copyright line and the license travel with copies or substantial parts of
+it. You don't have to publish your changes, and there is no warranty. The license covers this code only: not the game's
+data, art, sounds or names, which stay Gravity's (see below), and not the two fan-made/AI-assisted badges in
+`assets/`.
 
 <img src="assets/ai-assisted.png" width="110" align="right" alt="AI-Assisted">
 <img src="assets/ro-fan-made.png" width="120" align="right" alt="RO Fan Made">
 
 **Ragnarok Online belongs to Gravity.** Ragnarok Online, its name, art, sounds, music, data and everything else in the
 game are the property of Gravity Co., Ltd. and its licensors. This is an unofficial, fan-made client: it is not
-official, and it is not affiliated with, endorsed by or sponsored by Gravity. The MIT / Apache-2.0 licenses above cover
-only this project's own code, never the game's content. No game data is included or distributed here; you bring your
+official, and it is not affiliated with, endorsed by or sponsored by Gravity. The license above covers only this
+project's own code, never the game's content. No game data is included or distributed here; you bring your
 own legally obtained files.
 
 ---
