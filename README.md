@@ -509,7 +509,7 @@ Open source under either of [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), 
 publish, sell or rebrand this code freely, private or commercial; the one condition is that the copyright and
 permission notice travel with copies or substantial parts of it. You don't have to publish your changes. The licenses
 cover this code only: not the game's data, art, sounds or names, which stay Gravity's (see below), and not the two
-fan-made/AI-assisted badges in `assets/`.
+fan-made/AI-assisted badges in `assets/` ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)).
 
 <img src="assets/ai-assisted.png" width="110" align="right" alt="AI-Assisted">
 <img src="assets/ro-fan-made.png" width="120" align="right" alt="RO Fan Made">
