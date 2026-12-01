@@ -10,6 +10,8 @@ code is, how an agent works here, and what "done" means. The points below are th
 - Never commit `.grf` files, extracted game data or screenshots; they are gitignored on purpose.
 - Keep `cargo fmt` and `cargo clippy --release --all-targets -- -D warnings` clean, and run the tests your change
   touches. Say plainly what you ran and what failed.
-- Protocol facts come from rathena's source (kindraywind/rathena, branch `rustnarok`), never from memory.
+- Protocol facts come from rathena's source (https://github.com/rathena/rathena), never from memory.
 - `ponytail:` comments on every deliberate shortcut or estimate, with what would replace it.
 - Don't push, open a PR or merge unless the user asked. Don't force-push or rewrite history without a word.
+- This is the user's own project, not a contribution to someone else's: no upstream to keep in sync, their name on the
+  commits.

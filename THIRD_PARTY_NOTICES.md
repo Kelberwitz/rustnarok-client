@@ -1,10 +1,7 @@
 # Third-party notices
 
-rustnarok-client's own code is written for this project. One file carries code from elsewhere, under these licenses, and two images are
-Gravity's artwork.
-
-If you redistribute a copy or a modified build, keep this file and the notices below with it: the MIT license under
-which the code in `src/grf/mixcrypt.rs` is taken asks for it.
+The code here is this project's own, except one file, which carries code from elsewhere and keeps its license with it.
+Two images are Gravity's artwork.
 
 ## src/grf/mixcrypt.rs — GRF "mixcrypt" decryption
 
@@ -35,13 +32,5 @@ used under the Apache License, Version 2.0 (full text in [licenses/APACHE-2.0.tx
 ## assets/ro-fan-made.png, assets/ai-assisted.png — fan-made and AI-assisted symbols
 
 The "RO Fan Made" logo and the "AI-Assisted" symbol are artwork from Gravity's Ragnarok creator pack, used unchanged to
-mark this project as an unofficial fan-made work that is built with AI assistance. They are not covered by this project's MIT / Apache-2.0
-licenses.
-
-© Gravity Co., LTD & Lee MyoungJin(studio DTDS). All Rights Reserved.
-
-## Thanks: roBrowser Legacy
-
-Thank you to the people behind roBrowser and its continuation, roBrowser Legacy (https://github.com/MrAntares/roBrowserLegacy):
-an open-source Ragnarok Online client that is a valuable reference for how the game's files and client behave. It is
-licensed under the GPL-3.0, and no code from it is in this repository.
+mark this client as an unofficial fan-made work built with AI assistance. They are not covered by this project's MIT /
+Apache-2.0 licenses.

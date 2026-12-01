@@ -1,19 +1,17 @@
 # Contributing
 
-Thanks for looking. rustnarok-client is in beta, and issues and pull requests are welcome. Contributions are taken
-under the same terms as the project, MIT OR Apache-2.0; you keep the copyright of what you write.
+This is a beta, and issues and pull requests are welcome. Contributions are taken under the project's own terms, MIT
+OR Apache-2.0; you keep the copyright of what you write.
 
 ## Working with an AI agent
 
-Most of this repository is worked with a coding agent (Claude Code, Codex, OpenCode, Cursor, …), and that is fine.
-Point the agent at [AGENTS.md](AGENTS.md) and `.claude/skills/rustnarok-dev/SKILL.md` before it edits, give it a
-server and game data to check against, and hold it to the same bar as a person: a contribution the agent can't verify
-is a draft, not a fix.
+Most of this repository is worked with a coding agent (Claude Code, Codex, OpenCode, Cursor, …). Point the agent at
+[AGENTS.md](AGENTS.md) and `.claude/skills/rustnarok-dev/SKILL.md` before it edits, give it a server and game data to
+check against, and hold it to the same bar as a person: a contribution the agent can't verify is a draft, not a fix.
 
 ## Before you start
 
-- Open an issue (or pick an [open one](https://github.com/kindraywind/rustnarok-client/issues)) for anything bigger than a
-  small fix, so we can agree on it first.
+- Open an issue (or pick an open one) for anything bigger than a small fix, so the shape can be agreed first.
 - **Never commit game data**: no `.grf`, nothing extracted from one, no screenshots of the game. Fact tables written by
   hand (`effects.txt`, `status_icons.txt`, `packet_lengths.txt`) are code. CI and review will turn such files down.
 - Protocol facts come from [rathena](https://github.com/rathena/rathena)'s source.

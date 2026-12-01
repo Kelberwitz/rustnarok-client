@@ -25,9 +25,8 @@ protocol fact. This skill is the how; AGENTS.md is the what and the bar.
 
 ## The repo's rules
 
-- **Clean room**: protocol facts from rathena's source (`src/map/clif.cpp`, `packets.hpp`, `clif_packetdb.hpp` on
-  kindraywind/rathena, branch `rustnarok`), file formats from public documentation, the look from the game's own
-  data files. No code from the official client.
+- **Clean room**: protocol facts from rathena's source (`src/map/clif.cpp`, `packets.hpp`, `clif_packetdb.hpp`), file
+  formats from public documentation, the look from the game's own data files. No code from the official client.
 - **No game data in git**: no .grf, nothing extracted from one, **no screenshots**. Hand-written fact tables
   (`effects.txt`, `status_icons.txt`, `packet_lengths.txt`) are code.
 - Comments say what the code does, plain and short; `ponytail:` marks shortcuts and estimates, with what would
@@ -40,7 +39,7 @@ protocol fact. This skill is the how; AGENTS.md is the what and the bar.
 ## What you need
 
 - The game data: see the README's Setup. `data.grf`, `data`, `System`, `BGM` are gitignored (symlinks are fine).
-- A rathena from kindraywind/rathena `rustnarok` (its RUSTNAROK.md), login on 127.0.0.1:6900.
+- A rathena (upstream, with the README's Server changes), login on 127.0.0.1:6900.
 - An accounts file outside the repo — `RUSTNAROK_CLIENT_ACCOUNTS`, default `~/.config/rustnarok/accounts.txt` —
   with `username:`/`password:` lines (`username2:`/`password2:` for a second account), each with a character in
   slot 0. Never print the passwords.
@@ -191,11 +190,10 @@ lead's call, 2026-10-18).
 
 ## Issue to PR
 
-0. **Pick it up visibly**: check it's free **right before** claiming, as its own step (no assignee, no "Taking this"
-   comment): another developer may have taken it minutes ago. Then assign yourself, react 👀 on the issue
-   (`gh api -X POST repos/kindraywind/rustnarok-client/issues/<n>/reactions -f content=eyes`) and comment that you've
-   taken it. A contributor without write access can't assign (`gh issue edit` is refused): the 👀 and the comment are
-   the claim. Comment again as it moves — what you found, the plan, the PR — in the issue's language.
+0. **Pick it up visibly**: check it's free **right before** claiming, as its own step: another session may have taken
+   it minutes ago. Then assign yourself, react 👀 on the issue and comment that you've taken it. Without write access
+   `gh issue edit` is refused: the 👀 and the comment are the claim. Comment again as it moves — what you found, the
+   plan, the PR — in the issue's language. With no remote at all, the issue is the task itself; work it and say so.
 1. Reproduce it in the running client and screenshot it. **A UI bug report needs a screenshot.** Attach it to the
    issue on GitHub (drag it into the comment box); never commit it.
 2. Check the protocol facts against rathena before planning; plan before writing code.
@@ -211,6 +209,5 @@ lead's call, 2026-10-18).
    2. **How was the fix verified?** `verify.sh` and the issue's scenario passing on the branch, after-screenshots.
    3. **How do we know nothing regressed?** The merge bar: unit tests, and the feature's own scenario (plus any it
       directly touches) passing with `check` against current main. Say what else you checked.
-   A contributor's PR comes from a fork, so `gh pr list --head issue-<n>` finds none: look with
-   `gh pr list --repo kindraywind/rustnarok-client --state all --search "<n>"`.
-6. Merge it (`gh pr merge --merge --delete-branch`), then `lane.sh rm` its lane.
+6. Open it in the user's own repository. Merge it only when the user asked (`gh pr merge --merge --delete-branch`), then
+   `lane.sh rm` its lane.

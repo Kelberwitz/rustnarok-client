@@ -7,7 +7,7 @@ set -euo pipefail
 G="$(cd "$(dirname "$0")" && pwd)"
 VER="${3:-20220406}"
 cd "$1/src/map"
-# A PACKETVER pinned in custom/defines_pre.hpp (kindraywind/rathena pins 20220406 there) beats -DPACKETVER, and every
+# A PACKETVER pinned in custom/defines_pre.hpp (a rathena pinned at 20220406 has it there) beats -DPACKETVER, and every
 # table would silently come out at the pinned version. config/packets.hpp's default is under #ifndef, so it doesn't.
 PINNED=$(sed -nE 's/^[[:space:]]*#define[[:space:]]+PACKETVER[[:space:]]+([0-9]+).*/\1/p' ../custom/defines_pre.hpp 2>/dev/null | head -1)
 if [ -n "$PINNED" ] && [ "$PINNED" != "$VER" ]; then
